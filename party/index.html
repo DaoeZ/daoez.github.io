@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0b">
+<title>Notflix · Watch party</title>
+<link rel="icon" href="../assets/img/icon-192.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script>(()=>{let l;try{l=localStorage.getItem("lang")}catch(e){}l=l||((navigator.language||"en").slice(0,2).toLowerCase()==="es"?"es":"en");document.documentElement.dataset.lang=l;document.documentElement.lang=l;})();</script>
+<style>
+  main { max-width: 30rem; margin: 0 auto; padding: 28px 18px 48px; }
+  .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+  .top .brand { width: 112px; }
+  h1 { font: 400 clamp(40px, 11vw, 56px)/.95 var(--display); text-transform: uppercase; margin-bottom: 22px; }
+  h1 b { font-weight: 400; color: #fff; }
+  h1 .soft { color: var(--muted); }
+  .ticket { max-width: none; justify-self: auto; }
+  .ticket-title img { max-height: 70px; max-width: 75%; object-fit: contain; object-position: left bottom; }
+  .overview { color: var(--muted); font-size: 15px; margin: 0 20px 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .actions { display: grid; gap: 10px; margin-top: 20px; }
+  .actions .btn { justify-content: center; }
+  .hint { color: var(--muted); font-size: 15px; text-align: center; margin-top: 18px; }
+  .party-code { white-space: nowrap; }
+  .stub .btn { padding: 0 14px; white-space: nowrap; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a class="brand" href="../" aria-label="Notflix"><svg aria-hidden="true" viewBox="0 0 738 200" fill="#E50914"><use href="#wm"/></svg></a>
+    <div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div>
+  </div>
+
+  <section id="party">
+    <h1><span lang="en"><b class="host-name"></b> <span class="soft">invited you to</span> <b class="title-name"></b></span><span lang="es"><b class="host-name"></b> <span class="soft">te invita a ver</span> <b class="title-name"></b></span></h1>
+
+    <article class="ticket" data-ui>
+      <div class="ticket-poster" id="poster">
+        <span class="chip"><span lang="en">Watch party</span><span lang="es">Ver en grupo</span></span>
+        <div class="ticket-title" id="titleBox"></div>
+      </div>
+      <p class="overview" id="overview" hidden></p>
+      <div class="ticket-body">
+        <div><div class="k"><span lang="en">Host</span><span lang="es">Anfitrión</span></div><div class="host"><span class="avatar" id="avatar"></span><span class="host-name"></span></div></div>
+        <div id="seatsBox" hidden><div class="k"><span lang="en">Seats</span><span lang="es">Asientos</span></div><div class="seats" id="seats"></div><div class="seats-text"><span lang="en"><span class="n"></span> of <span class="m"></span> taken</span><span lang="es"><span class="n"></span> de <span class="m"></span> ocupados</span></div></div>
+      </div>
+      <div class="tear"><i></i><i></i></div>
+      <div class="stub">
+        <div><div class="k"><span lang="en">Party code</span><span lang="es">Código</span></div><div class="party-code" id="code"></div></div>
+        <button class="btn btn-dark" id="copy" type="button"><span class="to-copy"><span lang="en">Copy code</span><span lang="es">Copiar código</span></span><span class="copied" hidden><span lang="en">Copied</span><span lang="es">Copiado</span></span></button>
+      </div>
+    </article>
+
+    <div class="actions">
+      <a class="btn btn-light" id="open"><span lang="en">Open in Notflix</span><span lang="es">Abrir en Notflix</span></a>
+      <a class="btn btn-dark" id="get" href="../download/"><span lang="en">Get Notflix</span><span lang="es">Descargar Notflix</span></a>
+    </div>
+    <p class="hint"><span lang="en">Or open Notflix › Settings › Profile and account › Watch party and type the code.</span><span lang="es">O abre Notflix › Configuración › Perfil y cuenta › Ver en grupo y escribe el código.</span></p>
+  </section>
+
+  <section id="invalid" hidden>
+    <h1><span lang="en">This invite link isn't valid</span><span lang="es">Este enlace de invitación no es válido</span></h1>
+    <p class="hint"><span lang="en">Ask your friend to send it again, or type the code in Notflix › Settings › Watch party.</span><span lang="es">Pide a tu amigo que te lo vuelva a mandar, o escribe el código en Notflix › Configuración › Ver en grupo.</span></p>
+  </section>
+</main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wm" viewBox="0 0 738 200"><path transform="translate(0 0)" d="M0,0h34v200h-34ZM78,0h34v200h-34ZM0.0,179.6L78.0,0.0L112.0,0.0L112.0,20.4L34.0,200.0L0.0,200.0Z"/><path transform="translate(128 0)" d="M44,0H56A44,44 0 0 1 100,44V156A44,44 0 0 1 56,200H44A44,44 0 0 1 0,156V44A44,44 0 0 1 44,0ZM48,34H52A14,14 0 0 1 66,48V152A14,14 0 0 1 52,166H48A14,14 0 0 1 34,152V48A14,14 0 0 1 48,34Z"/><path transform="translate(244 0)" d="M0,0h104v34h-104ZM35.0,0h34v200h-34Z"/><path transform="translate(364 0)" d="M0,0h34v200h-34ZM0,0h92v34h-92ZM0,86h78v32h-78Z"/><path transform="translate(472 0)" d="M0,0h34v200h-34ZM0,166h88v34h-88Z"/><path transform="translate(576 0)" d="M0,0h34v200h-34Z"/><path transform="translate(626 0)" d="M0.0,0.0L38.0,0.0L112.0,200.0L74.0,200.0ZM74.0,0.0L112.0,0.0L38.0,200.0L0.0,200.0Z"/></symbol></svg>
+<script src="../assets/site.js" defer></script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const all = c => document.querySelectorAll(c);
+  // Link: /party/#CODE?t=Title&h=Host&a=avatar&b=backdrop&l=logo&o=overview&n=taken&m=max (all but the code optional).
+  const [rawCode, query = ""] = location.hash.slice(1).split("?");
+  const code = (rawCode || "").toUpperCase();
+  if (!/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{6}$/.test(code)) { $("party").hidden = true; $("invalid").hidden = false; return; }
+  const p = new URLSearchParams(query);
+  const text = (k, max) => (p.get(k) || "").trim().slice(0, max);
+  const image = k => { const u = text(k, 512); return /^https:\/\/[^\s"'()\\]+$/i.test(u) ? u : ""; };
+  const title = text("t", 120), host = text("h", 40) || "A friend", overview = text("o", 400);
+
+  all(".host-name").forEach(n => n.textContent = host);
+  all("[lang=en] .title-name").forEach(n => n.textContent = title || "a movie");
+  all("[lang=es] .title-name").forEach(n => n.textContent = title || "una peli");
+  if (!text("h", 40)) all("[lang=es] .host-name").forEach(n => n.textContent = "Un amigo");
+  if (title) document.title = `Notflix · ${title}`;
+
+  const backdrop = image("b"); if (backdrop) $("poster").style.backgroundImage = `url("${backdrop}")`;
+  const logo = image("l");
+  if (logo) { const img = new Image(); img.alt = title; img.src = logo; img.onerror = () => { $("titleBox").textContent = title; }; $("titleBox").appendChild(img); }
+  else $("titleBox").textContent = title;
+  if (overview) { $("overview").textContent = overview; $("overview").hidden = false; }
+
+  const avatar = image("a");
+  if (avatar) $("avatar").style.backgroundImage = `url("${avatar}")`; else $("avatar").textContent = host.charAt(0).toUpperCase();
+
+  const max = Math.min(parseInt(p.get("m"), 10) || 0, 16), taken = Math.min(Math.max(parseInt(p.get("n"), 10) || 1, 1), max);
+  if (max > 0) {
+    for (let i = 0; i < max; i++) { const s = document.createElement("span"); s.className = "seat" + (i < taken ? " taken" : ""); $("seats").appendChild(s); }
+    all("#seatsBox .n").forEach(n => n.textContent = taken);
+    all("#seatsBox .m").forEach(n => n.textContent = max);
+    $("seatsBox").hidden = false;
+  }
+
+  $("code").textContent = `${code.slice(0, 3)} ${code.slice(3)}`;
+  $("copy").dataset.copy = code;
+  $("open").href = `notflix://party/${code}`;
+  // The iPhone build is a private beta: no public download button there.
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent)) $("get").hidden = true;
+})();
+</script>
+</body>
+</html>

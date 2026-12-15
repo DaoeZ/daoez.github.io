@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /party/
+Sitemap: https://daoez.github.io/sitemap.xml
