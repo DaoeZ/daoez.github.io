@@ -1,0 +1,47 @@
+{
+  "name": "Notflix",
+  "identifier": "io.github.daoez.notflix",
+  "sourceURL": "https://daoez.github.io/apps.json",
+  "subtitle": "Free and open source",
+  "description": "A cinema for your iPhone and iPad. Notflix plays the Stremio add-ons you choose, with profiles, My list and downloads.\n\nUn cine para tu iPhone y tu iPad. Notflix reproduce los complementos de Stremio que tú eliges, con perfiles, Mi lista y descargas.",
+  "iconURL": "https://daoez.github.io/assets/img/icon-192.png",
+  "website": "https://daoez.github.io",
+  "tintColor": "#E50914",
+  "apps": [
+    {
+      "name": "Notflix",
+      "bundleIdentifier": "com.notflix.mobile",
+      "developerName": "DaoeZ",
+      "subtitle": "A cinema for your add-ons",
+      "localizedDescription": "A cinema for your iPhone and iPad. Notflix plays the Stremio add-ons you choose, with profiles, My list and downloads.\n\nUn cine para tu iPhone y tu iPad. Notflix reproduce los complementos de Stremio que tú eliges, con perfiles, Mi lista y descargas.",
+      "iconURL": "https://daoez.github.io/assets/img/icon-192.png",
+      "tintColor": "#E50914",
+      "category": "entertainment",
+      "screenshots": [
+        "https://daoez.github.io/assets/img/phone/home.jpg",
+        "https://daoez.github.io/assets/img/phone/details.jpg",
+        "https://daoez.github.io/assets/img/phone/what-to-watch.jpg",
+        "https://daoez.github.io/assets/img/phone/downloads.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.10",
+          "buildVersion": "168",
+          "date": "2026-12-14T20:39:44Z",
+          "localizedDescription": "What's new / Novedades: https://github.com/DaoeZ/notflix/releases/tag/1.0.10",
+          "downloadURL": "https://github.com/DaoeZ/notflix/releases/download/1.0.10/Notflix.ipa",
+          "size": 91413455,
+          "sha256": "32f19c305fdb2dca2c39339673fbd1e502ccffd9249ca052f06067ee75bb15e2",
+          "minOSVersion": "16.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Notflix connects to media servers on your local network."
+        }
+      }
+    }
+  ],
+  "news": []
+}

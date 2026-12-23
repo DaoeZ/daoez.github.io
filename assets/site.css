@@ -143,8 +143,9 @@ html[data-lang="es"] body [lang="en"] { display: none !important; }
 .last-word:hover { color: var(--accent); transform: translateX(12px); }
 
 @media (max-width: 900px) {
-  .open { padding-top: 0; padding-bottom: 32px; }
-  .open .slot { left: 0; right: 0; width: 100%; top: 116px; height: 36svh; }
+  /* The N takes the room the words leave, so it never lands on them. */
+  .open { padding-top: 0; padding-bottom: 32px; grid-template-rows: 1fr auto; }
+  .open .slot { position: relative; inset: auto; align-self: stretch; width: 100%; height: auto; min-height: 170px; margin: 116px 0 28px; }
   .open-say { max-width: none; }
   .open-say p { font-size: 18px; margin: 16px 0 20px; }
   .open h1 { font-size: 17.5vw; }
@@ -152,7 +153,8 @@ html[data-lang="es"] body [lang="en"] { display: none !important; }
   .lobby-list a { grid-template-columns: 1fr; padding: 14px 0; }
   .lobby-list b { font-size: 24vw; }
   .ask-head { position: static; }
-  .last .slot { left: 0; right: 0; width: 100%; top: 12vh; height: 48vh; }
+  .last { grid-template-rows: 1fr auto; padding-top: 12vh; }
+  .last .slot { position: relative; inset: auto; align-self: stretch; width: 100%; height: auto; min-height: 170px; margin-bottom: 28px; }
   .last-word { font-size: 25vw; }
 }
 
@@ -184,6 +186,7 @@ html[data-lang="es"] body [lang="en"] { display: none !important; }
 .prose .steps li { counter-increment: step; display: grid; grid-template-columns: 72px minmax(0, 1fr); align-items: baseline; margin: 0; padding: 14px 0; }
 .steps li::before { content: counter(step); font: 400 64px/.8 var(--display); }
 .steps li > span { grid-column: 2; }
+.steps .hero-actions { margin-top: 16px; }
 
 /* A white sheet, like the billboard outside: what you can skip. */
 .sheet { background: var(--ink); color: #000; padding-block: clamp(72px, 8vw, 130px); }
@@ -239,7 +242,7 @@ html[data-lang="es"] body [lang="en"] { display: none !important; }
   .cast li { grid-template-columns: minmax(0, 1fr); }
   .cast p { justify-self: start; text-align: left; order: 2; padding: 0; }
   .cast a { font-size: 14vw; }
-  .page-last .slot { left: 0; right: 0; width: 100%; top: 8vh; height: 40vh; }
+  .page-last .slot { top: auto; width: 100%; height: auto; }
 }
 
 /* ===== Footer: inverted, columns above, the wordmark below ===== */

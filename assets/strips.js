@@ -45,7 +45,7 @@ const Strips = (() => {
   const letter = r => {
     // Every five seconds a gleam runs through it, left to right.
     const gleam = clock / 5000 % 1 * 220 - 60;
-    const s = r.height / 200, x0 = r.left + (r.width - 112 * s) / 2, y0 = r.top, w = 34 / 38 * s * 1.35;
+    const s = Math.min(r.height / 200, r.width / 112), x0 = r.left + (r.width - 112 * s) / 2, y0 = r.top, w = 34 / 38 * s * 1.35;
     for (let i = 0; i < N; i++) {
       const bar = i < 38 ? 0 : i < 76 ? 1 : 2;
       const u = bar === 2 ? (i - 76 + .5) / 44 : (i % 38 + .5) / 38;
@@ -58,7 +58,7 @@ const Strips = (() => {
         ax += Math.sign(dx) * f * 34; bx += Math.sign(dx) * f * 34; z = f * (60 + 160 * rnd[i]);
       }
       const lit = calm ? 0 : Math.exp(-(((a + b) / 2 - gleam) ** 2) / 160);
-      put(i, ax, y0, bx, y0 + 200 * s, w, (bar === 2 ? .5 + .5 * u : .86 + .14 * rnd[i]) + lit * .3, z + lit * 26, lit * .35);
+      put(i, ax, y0, bx, y0 + 200 * s, w, (bar === 2 ? .5 + .5 * u : .86 + .14 * rnd[i]) + lit * .3, z, lit * .35);
     }
   };
 
@@ -131,7 +131,7 @@ const Strips = (() => {
       const dx = x - mouse.x;
       if (mouse.y > r.top - 40 && mouse.y < r.bottom + 40) { const f = Math.exp(-dx * dx / 9000); x += Math.sign(dx) * f * 34; z = f * (60 + 160 * rnd[i]); }
       const lit = calm ? 0 : Math.exp(-((u - gleam) ** 2) / 200);
-      put(i, x, y0 + a * s, x, y0 + b * s, step * s * 1.12, runs[i] ? .62 + .38 * pleat(i) + lit * .3 : 0, z + lit * 26, lit * .35);
+      put(i, x, y0 + a * s, x, y0 + b * s, step * s * 1.12, runs[i] ? .62 + .38 * pleat(i) + lit * .3 : 0, z, lit * .35);
     }
   };
 
@@ -189,9 +189,9 @@ const Strips = (() => {
       const [ax, ay, k] = project(cur[o], cur[o + 1], cur[o + 2]), [bx, by] = project(cur[o + 3], cur[o + 4], cur[o + 5]);
       const w = w0 * k, hot = clamp(cur[o + HOT], 0, 1), c = Math.min(1, l);
       const line = (width, style) => { g.lineWidth = width; g.strokeStyle = style; g.beginPath(); g.moveTo(ax, ay); g.lineTo(bx, by); g.stroke(); };
-      if (w < 30) line(w + 16, `rgba(229,9,20,${(.09 * c).toFixed(3)})`);
+      if (w < 30) line(w + Math.min(16, 4 * w), `rgba(229,9,20,${(.09 * c).toFixed(3)})`);
       line(w, `rgb(${Math.round(24 + 205 * c + 20 * hot)},${Math.round(4 + 5 * c + 230 * hot)},${Math.round(6 + 14 * c + 220 * hot)})`);
-      if (shape !== "house" && c > .7) line(Math.max(1, w * .22), `rgba(255,86,92,${((c - .7) * 1.5).toFixed(3)})`);
+      if (shape !== "house" && c > .7) line(Math.max(.5, w * .22), `rgba(255,86,92,${((c - .7) * 1.5).toFixed(3)})`);
     }
   };
 
@@ -229,15 +229,17 @@ const Strips = (() => {
   const wake = () => { woke = performance.now(); if (!running) { running = true; last = woke; requestAnimationFrame(tick); } };
 
   const size = () => {
-    const dpr = Math.min(devicePixelRatio || 1, 2);
     W = innerWidth; H = innerHeight;
+    // Thin strips need every pixel of a phone's screen; a big screen is fine with two per point.
+    const dpr = Math.min(devicePixelRatio || 1, W < 700 ? 3 : 2);
     canvas.width = W * dpr; canvas.height = H * dpr;
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
     wake();
   };
   addEventListener("resize", size);
   addEventListener("scroll", wake, { passive: true });
-  addEventListener("pointermove", e => { mouse.x = e.clientX; mouse.y = e.clientY; if (S.touch.has(shape)) wake(); }, { passive: true });
+  // A finger scrolls the page and then is gone: only a real pointer opens the strips.
+  addEventListener("pointermove", e => { if (e.pointerType === "touch") return; mouse.x = e.clientX; mouse.y = e.clientY; if (S.touch.has(shape)) wake(); }, { passive: true });
   document.addEventListener("pointerleave", () => { mouse.x = mouse.y = -9999; wake(); });
   // They start scattered in the dark, far away, and fly in.
   for (let i = 0; i < N; i++) {
