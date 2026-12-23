@@ -30,54 +30,76 @@
   <a class="btn btn-red" href="../download/"><span lang="en">Get Notflix</span><span lang="es">Descargar</span></a>
 </header>
 <main id="main">
+<canvas id="strips" aria-hidden="true"></canvas>
 
-<header class="page-head"><div class="wrap page-head-grid">
-  <div data-rise>
-  <h1 class="display"><span lang="en">Add-ons guide</span><span lang="es">Complementos</span></h1>
-  <p lang="en">Notflix comes with no content. Like Stremio and Nuvio, it uses add-ons: small services you install that bring catalogs and sources. If Play only finds trailers, you have no source add-on yet.</p><p lang="es">Notflix no trae contenido. Igual que Stremio y Nuvio, funciona con complementos: pequeños servicios que instalas y que traen catálogos y fuentes. Si Play solo encuentra tráilers, aún no tienes un complemento de fuentes.</p>
-  
+<section class="open page-open" data-strips="cut" data-cut="piece">
+  <div class="slot"></div>
+  <div class="open-say">
+    <h1 class="display"><span class="line"><span><span lang="en">Add-ons</span><span lang="es">Complementos</span></span></span></h1>
+    <p lang="en">Notflix comes with no content. Like Stremio and Nuvio, it uses add-ons: small services you install that bring catalogs and sources. If Play only finds trailers, you have no source add-on yet.</p><p lang="es">Notflix no trae contenido. Igual que Stremio y Nuvio, funciona con complementos: pequeños servicios que instalas y que traen catálogos y fuentes. Si Play solo encuentra tráilers, aún no tienes un complemento de fuentes.</p>
+    <div class="hero-actions"><a class="btn btn-red" href="#easy"><span lang="en">The easy way</span><span lang="es">La forma fácil</span></a><a class="btn btn-dark" href="#link"><span lang="en">I have a link</span><span lang="es">Tengo un enlace</span></a><a class="btn btn-dark" href="#already"><span lang="en">I use Nuvio or Stremio</span><span lang="es">Ya uso Nuvio o Stremio</span></a></div>
   </div>
-  <img class="page-head-img" src="../assets/img/phone/details.jpg" width="540" height="1142" alt="A series page in the Notflix phone app with Next up and Download">
-</div></header>
-<div class="wrap page-body">
-  <nav class="toc" aria-label="On this page"><ol><li><a href="#easy"><span lang="en">The easy way</span><span lang="es">La forma fácil</span></a></li><li><a href="#link"><span lang="en">Install by link</span><span lang="es">Instalar con enlace</span></a></li><li><a href="#already"><span lang="en">From Nuvio or Stremio</span><span lang="es">Desde Nuvio o Stremio</span></a></li><li><a href="#debrid"><span lang="en">Debrid services</span><span lang="es">Servicios debrid</span></a></li><li><a href="#help"><span lang="en">Where to find more</span><span lang="es">Dónde encontrar más</span></a></li></ol></nav>
-  <div class="prose"><section id="easy" data-rise><h2><span lang="en">The easy way, in five minutes</span><span lang="es">La forma fácil, en cinco minutos</span></h2><div lang="en"><p>The <strong>Stremio Account Bootstrapper</strong> builds a ready-made set of add-ons into a Nuvio account, and Notflix loads it when you sign in.</p><ol>
-      <li>On a phone or computer, open <a href="https://bootstrapper.stremx.net/">bootstrapper.stremx.net</a>.</li>
-      <li>Under Authentication, choose <strong>Nuvio</strong> and sign in, or register if you have no account.</li>
-      <li>Step 1: pick the <strong>Standard</strong> preset. Avoid “No streams”, which installs no sources.</li>
-      <li>Step 2: pick your language.</li>
-      <li>Step 3, optional: if you have a debrid service, choose it and paste your key. Otherwise leave it on None.</li>
-      <li>Step 8: press <strong>Load preset add-ons</strong>.</li>
-      <li>Step 10: press the button to <strong>initialise or sync the account</strong>. Don't skip it.</li>
-      <li>In Notflix, go to <strong>Settings › Account</strong> and sign in with the same Nuvio account. On TV, scan the QR code.</li></ol>
-      <p class="note">The Bootstrapper replaces the add-ons that account already had. Use its backup button first if you care about your current set. If Play is still grey, sign out and back in.</p></div><div lang="es"><p>El <strong>Stremio Account Bootstrapper</strong> monta un conjunto de complementos listo para usar en una cuenta de Nuvio, y Notflix lo carga al iniciar sesión.</p><ol>
-      <li>Desde el móvil o el ordenador, entra en <a href="https://bootstrapper.stremx.net/">bootstrapper.stremx.net</a>.</li>
-      <li>En Autenticación, elige <strong>Nuvio</strong> e inicia sesión, o regístrate si no tienes cuenta.</li>
-      <li>Paso 1: elige el preset <strong>Estándar</strong>. Evita «Sin transmisiones», que no instala fuentes.</li>
-      <li>Paso 2: elige Español (España) o Español (Latino).</li>
-      <li>Paso 3, opcional: si tienes un servicio debrid, elígelo y pega tu clave. Si no, déjalo en Ninguno.</li>
-      <li>Paso 8: pulsa <strong>Cargar complementos del preset</strong>.</li>
-      <li>Paso 10: pulsa el botón para <strong>inicializar o sincronizar la cuenta</strong>. No te lo saltes.</li>
-      <li>En Notflix, ve a <strong>Configuración › Cuenta</strong> e inicia sesión con esa misma cuenta de Nuvio. En la tele, con el código QR.</li></ol>
-      <p class="note">El Bootstrapper sustituye los complementos que ya tuviera esa cuenta. Si te importan, usa antes su botón de copia de seguridad. Si Play sigue en gris, cierra sesión y vuelve a entrar.</p></div></section><section id="link" data-rise><h2><span lang="en">Install an add-on by its link</span><span lang="es">Instalar un complemento con su enlace</span></h2><div lang="en"><p>Every add-on has an install link, usually ending in <code>manifest.json</code>, that you get from its own website, often after a Configure page.</p>
+</section>
+
+<div class="parts" data-strips="curtain">
+<section class="part" id="easy">
+  <h2 class="h2"><span lang="en">The easy way, in five minutes</span><span lang="es">La forma fácil, en cinco minutos</span></h2>
+  <div class="prose" data-rise><div lang="en"><p>The <strong>Stremio Account Bootstrapper</strong> builds a ready-made set of add-ons into a Nuvio account, and Notflix loads it when you sign in.</p><ol class="steps">
+      <li><span>On a phone or computer, open <a href="https://bootstrapper.stremx.net/">bootstrapper.stremx.net</a>.</span></li>
+      <li><span>Under Authentication, choose <strong>Nuvio</strong> and sign in, or register if you have no account.</span></li>
+      <li><span>In its step 1, pick the <strong>Standard</strong> preset. Avoid “No streams”, which installs no sources.</span></li>
+      <li><span>In its step 2, pick your language.</span></li>
+      <li><span>In its step 3, which is optional: if you have a debrid service, choose it and paste your key. Otherwise leave it on None.</span></li>
+      <li><span>In its step 8, press <strong>Load preset add-ons</strong>.</span></li>
+      <li><span>In its step 10, press the button to <strong>initialise or sync the account</strong>. Don't skip it.</span></li>
+      <li><span>In Notflix, go to <strong>Settings › Account</strong> and sign in with the same Nuvio account. On TV, scan the QR code.</span></li></ol>
+      <p class="note">The Bootstrapper replaces the add-ons that account already had. Use its backup button first if you care about your current set. If Play is still grey, sign out and back in.</p></div><div lang="es"><p>El <strong>Stremio Account Bootstrapper</strong> monta un conjunto de complementos listo para usar en una cuenta de Nuvio, y Notflix lo carga al iniciar sesión.</p><ol class="steps">
+      <li><span>Desde el móvil o el ordenador, entra en <a href="https://bootstrapper.stremx.net/">bootstrapper.stremx.net</a>.</span></li>
+      <li><span>En Autenticación, elige <strong>Nuvio</strong> e inicia sesión, o regístrate si no tienes cuenta.</span></li>
+      <li><span>En su paso 1, elige el preset <strong>Estándar</strong>. Evita «Sin transmisiones», que no instala fuentes.</span></li>
+      <li><span>En su paso 2, elige Español (España) o Español (Latino).</span></li>
+      <li><span>En su paso 3, que es opcional: si tienes un servicio debrid, elígelo y pega tu clave. Si no, déjalo en Ninguno.</span></li>
+      <li><span>En su paso 8, pulsa <strong>Cargar complementos del preset</strong>.</span></li>
+      <li><span>En su paso 10, pulsa el botón para <strong>inicializar o sincronizar la cuenta</strong>. No te lo saltes.</span></li>
+      <li><span>En Notflix, ve a <strong>Configuración › Cuenta</strong> e inicia sesión con esa misma cuenta de Nuvio. En la tele, con el código QR.</span></li></ol>
+      <p class="note">El Bootstrapper sustituye los complementos que ya tuviera esa cuenta. Si te importan, usa antes su botón de copia de seguridad. Si Play sigue en gris, cierra sesión y vuelve a entrar.</p></div></div>
+</section>
+<section class="part" id="link">
+  <h2 class="h2"><span lang="en">Install with a link</span><span lang="es">Instalar con un enlace</span></h2>
+  <div class="prose" data-rise><div lang="en"><p>Every add-on has an install link, usually ending in <code>manifest.json</code>, that you get from its own website, often after a Configure page.</p>
       <h3>On TV</h3><p><strong>Settings › Add-ons › Install add-on</strong> and paste the link. Typing with a remote is slow, so use <strong>Manage from phone</strong>: scan the QR and paste the link on your phone. Both must be on the same Wi-Fi.</p>
       <h3>On the phone</h3><p><strong>Settings › Add-ons</strong>, paste the link and tap Install.</p>
       <p class="note">Treat configured add-on links like passwords: they often contain your settings or your debrid key. Don't post them publicly.</p></div><div lang="es"><p>Cada complemento tiene un enlace de instalación, que suele acabar en <code>manifest.json</code>. Lo consigues en su propia web, a menudo después de una página de Configurar.</p>
       <h3>En la tele</h3><p><strong>Configuración › Complementos › Instalar complemento</strong> y pega el enlace. Escribir con el mando es lento, así que usa <strong>Administrar desde teléfono</strong>: escanea el QR y pega el enlace en el móvil. Los dos tienen que estar en la misma wifi.</p>
       <h3>En el móvil</h3><p><strong>Configuración › Complementos</strong>, pega el enlace y pulsa Instalar.</p>
-      <p class="note">Trata los enlaces configurados como contraseñas: muchas veces llevan tus ajustes o tu clave debrid. No los publiques.</p></div></section><section id="already" data-rise><h2><span lang="en">You already use Nuvio or Stremio</span><span lang="es">Ya usas Nuvio o Stremio</span></h2><div lang="en"><p><strong>Nuvio:</strong> sign in to Notflix with your Nuvio account in Settings › Account. Your add-ons come with you.</p><p><strong>Stremio:</strong> your add-ons live in your Stremio account. Run the Bootstrapper above, or open each add-on's Configure page and install its link in Notflix.</p></div><div lang="es"><p><strong>Nuvio:</strong> inicia sesión en Notflix con tu cuenta de Nuvio en Configuración › Cuenta. Tus complementos vienen contigo.</p><p><strong>Stremio:</strong> tus complementos están en tu cuenta de Stremio. Usa el Bootstrapper de arriba, o abre la página de Configurar de cada complemento e instala su enlace en Notflix.</p></div></section><section id="debrid" data-rise><h2><span lang="en">Optional: a debrid service</span><span lang="es">Opcional: un servicio debrid</span></h2><div lang="en"><p>A debrid service is a paid account, usually €3 to €10 a month, that many add-ons can use. You don't need one. With one, most streams start almost at once, play more steadily and reach 4K more easily.</p><ol>
-      <li>Sign up with one: <a href="https://real-debrid.com/">Real-Debrid</a>, <a href="https://torbox.app/">TorBox</a>, <a href="https://alldebrid.com/">AllDebrid</a> or <a href="https://www.premiumize.me/">Premiumize</a>.</li>
-      <li>Copy your API key from your account page.</li><li>Paste it in step 3 of the Bootstrapper, or on each add-on's Configure page, and install the new link.</li></ol></div><div lang="es"><p>Un servicio debrid es una cuenta de pago, normalmente de 3 a 10 € al mes, que muchos complementos pueden usar. No hace falta. Con uno, casi todo empieza al instante, va más estable y llega a 4K con más facilidad.</p><ol>
-      <li>Date de alta en uno: <a href="https://real-debrid.com/">Real-Debrid</a>, <a href="https://torbox.app/">TorBox</a>, <a href="https://alldebrid.com/">AllDebrid</a> o <a href="https://www.premiumize.me/">Premiumize</a>.</li>
-      <li>Copia tu clave de API desde la página de tu cuenta.</li><li>Pégala en el paso 3 del Bootstrapper, o en la página de Configurar de cada complemento, e instala el enlace nuevo.</li></ol></div></section><section id="help" data-rise><h2><span lang="en">Where to find more</span><span lang="es">Dónde encontrar más</span></h2><div lang="en"><ul><li><a href="https://www.reddit.com/r/StremioAddons/">r/StremioAddons</a>: the biggest community for add-ons and guides.</li><li><a href="https://stremio-addons.net/">stremio-addons.net</a>: a searchable catalogue of community add-ons.</li><li><a href="https://luckynumb3rs.github.io/stremio-perfect-setup/">Stremio and Nuvio Perfect Setup</a>: a beginner's guide.</li><li><a href="https://www.reddit.com/r/NotflixTV/">r/NotflixTV</a>: the pinned post, and help with Notflix itself.</li></ul>
+      <p class="note">Trata los enlaces configurados como contraseñas: muchas veces llevan tus ajustes o tu clave debrid. No los publiques.</p></div></div>
+</section>
+<section class="part" id="already">
+  <h2 class="h2"><span lang="en">You already use Nuvio or Stremio</span><span lang="es">Ya usas Nuvio o Stremio</span></h2>
+  <div class="prose" data-rise><div lang="en"><p><strong>Nuvio:</strong> sign in to Notflix with your Nuvio account in Settings › Account. Your add-ons come with you.</p><p><strong>Stremio:</strong> your add-ons live in your Stremio account. Run the Bootstrapper above, or open each add-on's Configure page and install its link in Notflix.</p></div><div lang="es"><p><strong>Nuvio:</strong> inicia sesión en Notflix con tu cuenta de Nuvio en Configuración › Cuenta. Tus complementos vienen contigo.</p><p><strong>Stremio:</strong> tus complementos están en tu cuenta de Stremio. Usa el Bootstrapper de arriba, o abre la página de Configurar de cada complemento e instala su enlace en Notflix.</p></div></div>
+</section>
+<section class="part sheet" id="debrid">
+  <h2 class="h2"><span lang="en">Optional: a debrid service</span><span lang="es">Opcional: un servicio debrid</span></h2>
+  <div class="prose" data-rise><div lang="en"><p>A debrid service is a paid account, usually €3 to €10 a month, that many add-ons can use. You don't need one. With one, most streams start almost at once, play more steadily and reach 4K more easily.</p><ol class="steps">
+      <li><span>Sign up with one: <a href="https://real-debrid.com/">Real-Debrid</a>, <a href="https://torbox.app/">TorBox</a>, <a href="https://alldebrid.com/">AllDebrid</a> or <a href="https://www.premiumize.me/">Premiumize</a>.</span></li>
+      <li><span>Copy your API key from your account page.</span></li><li><span>Paste it in step 3 of the Bootstrapper, or on each add-on's Configure page, and install the new link.</span></li></ol></div><div lang="es"><p>Un servicio debrid es una cuenta de pago, normalmente de 3 a 10 € al mes, que muchos complementos pueden usar. No hace falta. Con uno, casi todo empieza al instante, va más estable y llega a 4K con más facilidad.</p><ol class="steps">
+      <li><span>Date de alta en uno: <a href="https://real-debrid.com/">Real-Debrid</a>, <a href="https://torbox.app/">TorBox</a>, <a href="https://alldebrid.com/">AllDebrid</a> o <a href="https://www.premiumize.me/">Premiumize</a>.</span></li>
+      <li><span>Copia tu clave de API desde la página de tu cuenta.</span></li><li><span>Pégala en el paso 3 del Bootstrapper, o en la página de Configurar de cada complemento, e instala el enlace nuevo.</span></li></ol></div></div>
+</section>
+<section class="part" id="help">
+  <h2 class="h2"><span lang="en">Where to find more</span><span lang="es">Dónde encontrar más</span></h2>
+  <div class="prose" data-rise><div lang="en"><ul><li><a href="https://www.reddit.com/r/StremioAddons/">r/StremioAddons</a>: the biggest community for add-ons and guides.</li><li><a href="https://stremio-addons.net/">stremio-addons.net</a>: a searchable catalogue of community add-ons.</li><li><a href="https://luckynumb3rs.github.io/stremio-perfect-setup/">Stremio and Nuvio Perfect Setup</a>: a beginner's guide.</li><li><a href="https://www.reddit.com/r/NotflixTV/">r/NotflixTV</a>: the pinned post, and help with Notflix itself.</li></ul>
       <p class="note">Add-ons are made by third parties, not by Notflix. Check what you install and that you may use it where you live.</p></div><div lang="es"><ul><li><a href="https://www.reddit.com/r/StremioAddons/">r/StremioAddons</a>: la mayor comunidad de complementos y guías.</li><li><a href="https://www.reddit.com/r/StremioEnEspanol/">r/StremioEnEspanol</a>: para contenido en español.</li><li><a href="https://stremio-addons.net/">stremio-addons.net</a>: un catálogo de complementos de la comunidad.</li><li><a href="https://www.reddit.com/r/NotflixTV/">r/NotflixTV</a>: el post fijado, y ayuda con Notflix.</li></ul>
-      <p class="note">Los complementos los hacen terceros, no Notflix. Revisa lo que instalas y que puedas usarlo donde vives.</p></div></section></div>
+      <p class="note">Los complementos los hacen terceros, no Notflix. Revisa lo que instalas y que puedas usarlo donde vives.</p></div></div>
+</section>
 </div>
-<a class="word-cta page-end" href="../download/">
-  <span class="say"><span lang="en">Pick your device and get the right file, with its Downloader code.</span><span lang="es">Elige tu aparato y llévate el archivo correcto, con su código de Downloader.</span></span>
-  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20"/></svg>
-  <span class="word"><span lang="en">Install</span><span lang="es">Instalar</span></span>
-</a>
+
+<section class="last page-last" data-strips="letter">
+  <div class="slot"></div>
+  <div><p class="last-say"><span lang="en">Pick your device and get the right file, with its code.</span><span lang="es">Elige tu aparato y llévate el archivo correcto, con su código.</span></p>
+  <a class="last-word" href="../download/"><span lang="en">Install</span><span lang="es">Instalar</span></a></div>
+</section>
+
 </main>
 <footer class="footer">
   <div class="footer-cols">
@@ -93,5 +115,6 @@
   </div>
 </footer>
 <script src="../assets/site.js" defer></script>
+<script src="../assets/strips.js" defer></script>
 </body>
 </html>

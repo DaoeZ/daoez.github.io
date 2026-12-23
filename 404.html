@@ -30,7 +30,17 @@
   <a class="btn btn-red" href="/download/"><span lang="en">Get Notflix</span><span lang="es">Descargar</span></a>
 </header>
 <main id="main">
-<header class="page-head" style="min-height:80svh"><div class="wrap"><h1 class="display"><span lang="en">Scene missing</span><span lang="es">Escena perdida</span></h1><p lang="en">This page isn't showing. Go back to the <a href="/">home page</a>.</p><p lang="es">Esta página no está en cartelera. Vuelve a la <a href="/">portada</a>.</p></div></header>
+<canvas id="strips" aria-hidden="true"></canvas>
+
+<section class="open lost" data-strips="lost">
+  <div class="slot"></div>
+  <div class="open-say">
+    <h1 class="display"><span class="line"><span><span lang="en">Scene</span><span lang="es">Escena</span></span></span> <span class="line"><span><span lang="en">missing</span><span lang="es">perdida</span></span></span></h1>
+    <p lang="en">This page isn't showing.</p><p lang="es">Esta página no está en cartelera.</p>
+    <a class="btn btn-red" id="back" href="/"><span lang="en">Back to the home page</span><span lang="es">Volver a la portada</span></a>
+  </div>
+</section>
+
 </main>
 <footer class="footer">
   <div class="footer-cols">
@@ -46,5 +56,10 @@
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
+<script src="/assets/strips.js" defer></script>
+<script>
+// Reach for the way back and the strips find their place.
+["pointerenter", "focus"].forEach(e => document.getElementById("back").addEventListener(e, () => { Strips.found = true; Strips.wake(); }));
+</script>
 </body>
 </html>

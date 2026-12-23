@@ -30,30 +30,39 @@
   <a class="btn btn-red" href="../download/"><span lang="en">Get Notflix</span><span lang="es">Descargar</span></a>
 </header>
 <main id="main">
+<canvas id="strips" aria-hidden="true"></canvas>
 
-<header class="page-head"><div class="wrap page-head-grid">
-  <div data-rise>
-  <h1 class="display"><span lang="en">Contact</span><span lang="es">Contacto</span></h1>
-  <p lang="en">Notflix is made by a small team in its free time. Public questions help the next person too, so start on Reddit when you can.</p><p lang="es">Notflix la hace un equipo pequeño en su tiempo libre. Las preguntas en público ayudan también al siguiente, así que empieza por Reddit cuando puedas.</p>
-  
+<section class="open page-open" data-strips="cut" data-cut="bubble">
+  <div class="slot"></div>
+  <div class="open-say">
+    <h1 class="display"><span class="line"><span><span lang="en">Contact</span><span lang="es">Contacto</span></span></span></h1>
+    <p lang="en">Notflix is made by a small team in its free time. Public questions help the next person too, so start on Reddit when you can.</p><p lang="es">Notflix la hace un equipo pequeño en su tiempo libre. Las preguntas en público ayudan también al siguiente, así que empieza por Reddit cuando puedas.</p>
+    
   </div>
-  <img class="page-head-img" src="../assets/img/tv/search.jpg" width="1600" height="900" alt="Search on the Notflix TV app with the phone keyboard QR">
-</div></header>
-<div class="wrap page-body">
-  <nav class="toc" aria-label="On this page"><ol><li><a href="#where"><span lang="en">Where to write</span><span lang="es">Dónde escribir</span></a></li><li><a href="#bugs"><span lang="en">Reporting a bug</span><span lang="es">Informar de un fallo</span></a></li></ol></nav>
-  <div class="prose"><section id="where" data-rise><h2><span lang="en">Where to write</span><span lang="es">Dónde escribir</span></h2><div lang="en"><div class="big-links">
-      <a href="https://www.reddit.com/r/NotflixTV/"><div><b>r/NotflixTV</b><span>Questions, ideas, help with add-ons and news about each version.</span></div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20"/></svg></a>
-      <a href="https://github.com/DaoeZ/notflix/issues/new/choose"><div><b>GitHub issues</b><span>Bugs and feature requests, with the details we need to fix them.</span></div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20"/></svg></a>
-      <a href="https://www.reddit.com/message/compose/?to=/r/NotflixTV"><div><b>Message the moderators</b><span>Private matters, or anything about the project itself.</span></div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20"/></svg></a></div></div><div lang="es"><div class="big-links">
-      <a href="https://www.reddit.com/r/NotflixTV/"><div><b>r/NotflixTV</b><span>Dudas, ideas, ayuda con complementos y novedades de cada versión.</span></div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20"/></svg></a>
-      <a href="https://github.com/DaoeZ/notflix/issues/new/choose"><div><b>Incidencias en GitHub</b><span>Fallos y peticiones de funciones, con los datos que hacen falta para arreglarlos.</span></div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20"/></svg></a>
-      <a href="https://www.reddit.com/message/compose/?to=/r/NotflixTV"><div><b>Escribir a los moderadores</b><span>Temas privados o cualquier cosa sobre el proyecto.</span></div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20"/></svg></a></div></div></section><section id="bugs" data-rise><h2><span lang="en">Reporting a bug</span><span lang="es">Informar de un fallo</span></h2><div lang="en"><p>Include these and we can usually answer in one reply:</p><ol><li>Your device: brand and model, such as “Xiaomi TV Box S” or “Pixel 8”.</li><li>Which file you installed: ARM32, ARM64, Universal or the phone app.</li><li>The Notflix version, in Settings › About.</li><li>What you did, what you expected and what happened. A photo of the screen helps.</li></ol><p class="note">Never post your add-on links, debrid keys or account details. They work like passwords.</p></div><div lang="es"><p>Con estos datos casi siempre podemos responder a la primera:</p><ol><li>Tu aparato: marca y modelo, como «Xiaomi TV Box S» o «Pixel 8».</li><li>Qué archivo instalaste: ARM32, ARM64, Universal o la app de móvil.</li><li>La versión de Notflix, en Configuración › Acerca de.</li><li>Qué hiciste, qué esperabas y qué pasó. Una foto de la pantalla ayuda.</li></ol><p class="note">No publiques nunca tus enlaces de complementos, claves debrid ni datos de tu cuenta. Funcionan como contraseñas.</p></div></section></div>
+</section>
+
+<section class="lobby" id="where" data-strips="curtain" aria-label="Contact">
+  <div class="lobby-list" data-rise>
+    <a data-link="discord" hidden><b>Discord</b><span><span lang="en">Ask, get help and hear about each version first.</span><span lang="es">Pregunta, pide ayuda y entérate antes de cada versión.</span></span></a>
+    <a href="https://www.reddit.com/r/NotflixTV/"><b>Reddit</b><span><span lang="en">Questions, ideas, help with add-ons and news about each version, in r/NotflixTV.</span><span lang="es">Dudas, ideas, ayuda con complementos y novedades de cada versión, en r/NotflixTV.</span></span></a>
+    <a href="https://github.com/DaoeZ/notflix/issues/new/choose"><b>GitHub</b><span><span lang="en">Bugs and feature requests, with the details we need to fix them.</span><span lang="es">Fallos y peticiones de funciones, con los datos que hacen falta para arreglarlos.</span></span></a>
+    <a href="https://www.reddit.com/message/compose/?to=/r/NotflixTV"><b><span lang="en">In private</span><span lang="es">En privado</span></b><span><span lang="en">Message the moderators: private matters, or anything about the project itself.</span><span lang="es">Escribe a los moderadores: temas privados o cualquier cosa sobre el proyecto.</span></span></a>
+  </div>
+</section>
+
+<div class="parts parts-next" data-strips="curtain">
+<section class="part" id="bugs">
+  <h2 class="h2"><span lang="en">Reporting a bug</span><span lang="es">Informar de un fallo</span></h2>
+  <div class="prose" data-rise><div lang="en"><p>Include these and we can usually answer in one reply:</p><ol class="steps"><li><span>Your device: brand and model, such as “Xiaomi TV Box S” or “Pixel 8”.</span></li><li><span>Which file you installed: ARM32, ARM64, Universal or the phone app.</span></li><li><span>The Notflix version, in Settings › About.</span></li><li><span>What you did, what you expected and what happened. A photo of the screen helps.</span></li></ol><p class="note">Never post your add-on links, debrid keys or account details. They work like passwords.</p></div><div lang="es"><p>Con estos datos casi siempre podemos responder a la primera:</p><ol class="steps"><li><span>Tu aparato: marca y modelo, como «Xiaomi TV Box S» o «Pixel 8».</span></li><li><span>Qué archivo instalaste: ARM32, ARM64, Universal o la app de móvil.</span></li><li><span>La versión de Notflix, en Configuración › Acerca de.</span></li><li><span>Qué hiciste, qué esperabas y qué pasó. Una foto de la pantalla ayuda.</span></li></ol><p class="note">No publiques nunca tus enlaces de complementos, claves debrid ni datos de tu cuenta. Funcionan como contraseñas.</p></div></div>
+</section>
 </div>
-<a class="word-cta page-end" href="../download/">
-  <span class="say"><span lang="en">Pick your device and get the right file, with its Downloader code.</span><span lang="es">Elige tu aparato y llévate el archivo correcto, con su código de Downloader.</span></span>
-  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20"/></svg>
-  <span class="word"><span lang="en">Install</span><span lang="es">Instalar</span></span>
-</a>
+
+<section class="last page-last" data-strips="letter">
+  <div class="slot"></div>
+  <div><p class="last-say"><span lang="en">Pick your device and get the right file, with its code.</span><span lang="es">Elige tu aparato y llévate el archivo correcto, con su código.</span></p>
+  <a class="last-word" href="../download/"><span lang="en">Install</span><span lang="es">Instalar</span></a></div>
+</section>
+
 </main>
 <footer class="footer">
   <div class="footer-cols">
@@ -69,5 +78,6 @@
   </div>
 </footer>
 <script src="../assets/site.js" defer></script>
+<script src="../assets/strips.js" defer></script>
 </body>
 </html>

@@ -30,38 +30,72 @@
   <a class="btn btn-red" href="../download/"><span lang="en">Get Notflix</span><span lang="es">Descargar</span></a>
 </header>
 <main id="main">
+<canvas id="strips" aria-hidden="true"></canvas>
 
-<header class="page-head"><div class="wrap page-head-grid">
-  <div data-rise>
-  <h1 class="display"><span lang="en">Download</span><span lang="es">Descargar</span></h1>
-  <p lang="en">Version <span data-version>1.0.10</span>. Free, for Android TV, Google TV, Fire TV and Android phones with Android 7.0 or newer. It installs next to Nuvio, not over it.</p><p lang="es">Versión <span data-version>1.0.10</span>. Gratis, para Android TV, Google TV, Fire TV y móviles con Android 7.0 o superior. Se instala junto a Nuvio, sin sustituirla.</p>
-  <div class="hero-actions"><a class="btn btn-red" href="#tv"><span lang="en">TV</span><span lang="es">Tele</span></a><a class="btn btn-dark" href="#phone"><span lang="en">Phone</span><span lang="es">Móvil</span></a><a class="btn btn-dark" href="#iphone">iPhone</a></div>
+<section class="open page-open" data-strips="cut" data-cut="arrow">
+  <div class="slot"></div>
+  <div class="open-say">
+    <h1 class="display"><span class="line"><span><span lang="en">Download</span><span lang="es">Descargar</span></span></span></h1>
+    <p lang="en">Version <span data-version>1.0.10</span>. Free, for Android TV, Google TV, Fire TV and Android phones with Android 7.0 or newer. It installs next to Nuvio, not over it.</p><p lang="es">Versión <span data-version>1.0.10</span>. Gratis, para Android TV, Google TV, Fire TV y móviles con Android 7.0 o superior. Se instala junto a Nuvio, sin sustituirla.</p>
+    <div class="hero-actions"><a class="btn btn-dark" href="#tv" data-pick="tv"><span lang="en">TV</span><span lang="es">Tele</span></a><a class="btn btn-dark" href="#phone" data-pick="phone"><span lang="en">Android phone</span><span lang="es">Móvil Android</span></a><a class="btn btn-dark" href="#iphone" data-pick="iphone">iPhone</a></div>
   </div>
-  <img class="page-head-img" src="../assets/img/phone/home.jpg" width="540" height="1142" alt="Notflix phone app Home screen">
-</div></header>
-<div class="wrap page-body">
-  <nav class="toc" aria-label="On this page"><ol><li><a href="#tv"><span lang="en">Android TV and Fire TV</span><span lang="es">Android TV y Fire TV</span></a></li><li><a href="#fire-tv"><span lang="en">First time on Fire TV</span><span lang="es">Primera vez en Fire TV</span></a></li><li><a href="#adb"><span lang="en">With a computer</span><span lang="es">Con un ordenador</span></a></li><li><a href="#phone"><span lang="en">Android phones</span><span lang="es">Móviles Android</span></a></li><li><a href="#iphone"><span lang="en">iPhone and iPad</span><span lang="es">iPhone y iPad</span></a></li><li><a href="#updates"><span lang="en">Updates</span><span lang="es">Actualizaciones</span></a></li><li><a href="#verify"><span lang="en">Check the files</span><span lang="es">Comprobar archivos</span></a></li></ol></nav>
-  <div class="prose"><section id="tv" data-rise><h2><span lang="en">Android TV and Fire TV</span><span lang="es">Android TV y Fire TV</span></h2><div lang="en"><p>Install the free <strong>Downloader</strong> app from your TV's store, open it, type the code and install. Allow Downloader to install apps when the TV asks.</p>
-      <table><thead><tr><th>Your device</th><th>File</th><th>Code</th></tr></thead><tbody>
-      <tr><td>Most TVs and sticks<br><span class="muted">Xiaomi, Fire TV, Chromecast with Google TV, TCL…</span></td><td><a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-armeabi-v7a.apk">Notflix-armeabi-v7a.apk</a></td><td class="num">6378067</td></tr><tr><td>Recent 64-bit boxes<br><span class="muted">Nvidia Shield, newer Google TV boxes</span></td><td><a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-arm64-v8a.apk">Notflix-arm64-v8a.apk</a></td><td class="num">8264266</td></tr><tr><td>Not sure<br><span class="muted">Works everywhere, bigger download</span></td><td><a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-universal.apk">Notflix-universal.apk</a></td><td class="num">3774482</td></tr>
-      </tbody></table><p class="note">The TV app is made for TVs and the phone app for phones. Install the right one on each device.</p></div><div lang="es"><p>Instala la app gratuita <strong>Downloader</strong> desde la tienda de tu tele, ábrela, escribe el código e instala. Deja que Downloader instale apps cuando la tele lo pregunte.</p>
-      <table><thead><tr><th>Tu aparato</th><th>Archivo</th><th>Código</th></tr></thead><tbody>
-      <tr><td>La mayoría de teles y sticks<br><span class="muted">Xiaomi, Fire TV, Chromecast con Google TV, TCL…</span></td><td><a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-armeabi-v7a.apk">Notflix-armeabi-v7a.apk</a></td><td class="num">6378067</td></tr><tr><td>Cajas recientes de 64 bits<br><span class="muted">Nvidia Shield, cajas Google TV nuevas</span></td><td><a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-arm64-v8a.apk">Notflix-arm64-v8a.apk</a></td><td class="num">8264266</td></tr><tr><td>No lo sé<br><span class="muted">Vale para todas, pesa más</span></td><td><a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-universal.apk">Notflix-universal.apk</a></td><td class="num">3774482</td></tr>
-      </tbody></table><p class="note">La app de tele es para teles y la de móvil para móviles. Instala la que toca en cada aparato.</p></div></section><section id="fire-tv" data-rise><h2><span lang="en">First time on Fire TV</span><span lang="es">Primera vez en Fire TV</span></h2><div lang="en"><ol><li>Search for <strong>Downloader</strong> on the Fire TV home screen and install it.</li><li>Go to <strong>Settings › My Fire TV › About</strong> and press <strong>Fire TV Stick</strong> seven times to unlock Developer options.</li><li>In <strong>Settings › My Fire TV › Developer options › Install unknown apps</strong>, turn on Downloader.</li><li>Open Downloader, type <strong>6378067</strong> and install.</li></ol></div><div lang="es"><ol><li>Busca <strong>Downloader</strong> en la pantalla de inicio del Fire TV e instálala.</li><li>Ve a <strong>Configuración › Mi Fire TV › Acerca de</strong> y pulsa siete veces sobre <strong>Fire TV Stick</strong> para desbloquear las opciones de desarrollador.</li><li>En <strong>Configuración › Mi Fire TV › Opciones para desarrolladores › Instalar aplicaciones desconocidas</strong>, activa Downloader.</li><li>Abre Downloader, escribe <strong>6378067</strong> e instala.</li></ol></div></section><section id="adb" data-rise><h2><span lang="en">With a computer</span><span lang="es">Con un ordenador</span></h2><div lang="en"><p>With ADB, from a computer on the same network as the TV:</p><pre><code>adb connect &lt;tv-ip-address&gt;
+</section>
+
+<section class="install" id="tv" data-for="tv" data-strips="code" aria-labelledby="tv-h">
+  <div class="install-head" data-rise>
+    <h2 class="h2" id="tv-h"><span lang="en">On your TV</span><span lang="es">En tu tele</span></h2>
+    <p lang="en">Install the free <strong>Downloader</strong> app from your TV's store, open it and type this code. Allow Downloader to install apps when the TV asks.</p><p lang="es">Instala la app gratuita <strong>Downloader</strong> desde la tienda de tu tele, ábrela y escribe este código. Deja que Downloader instale apps cuando la tele lo pregunte.</p>
+  </div>
+  <div class="digits" role="img" aria-labelledby="code-label"></div>
+  <p class="skip" aria-live="polite"><span lang="en">Code</span><span lang="es">Código</span> <span id="code-label">6378067</span></p>
+  <fieldset class="devices"><legend class="skip"><span lang="en">Your device</span><span lang="es">Tu aparato</span></legend><label class="device"><input type="radio" name="device" value="6378067" data-apk="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-armeabi-v7a.apk" checked><b><span lang="en">Most TVs and sticks</span><span lang="es">Casi todas las teles</span></b><span><span lang="en">Xiaomi, Fire TV, Chromecast, TCL…</span><span lang="es">Xiaomi, Fire TV, Chromecast, TCL…</span></span></label><label class="device"><input type="radio" name="device" value="8264266" data-apk="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-arm64-v8a.apk"><b><span lang="en">Recent 64-bit boxes</span><span lang="es">Cajas recientes de 64 bits</span></b><span><span lang="en">Nvidia Shield, newer Google TV boxes</span><span lang="es">Nvidia Shield, cajas Google TV nuevas</span></span></label><label class="device"><input type="radio" name="device" value="3774482" data-apk="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-universal.apk"><b><span lang="en">Not sure</span><span lang="es">No lo sé</span></b><span><span lang="en">Works everywhere, bigger download</span><span lang="es">Vale para todas, pesa más</span></span></label></fieldset>
+  <div class="install-actions">
+    <button type="button" class="btn btn-red" id="code-copy" data-copy="6378067"><span class="to-copy"><span lang="en">Copy the code</span><span lang="es">Copiar el código</span></span><span class="copied" hidden><span lang="en">Copied</span><span lang="es">Copiado</span></span></button>
+    <a class="btn btn-dark" id="code-apk" href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-armeabi-v7a.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg><span lang="en">Download the APK</span><span lang="es">Descargar el APK</span></a>
+  </div>
+</section>
+
+<div class="parts" data-strips="curtain">
+<section class="part" id="fire-tv" data-for="tv">
+  <h2 class="h2"><span lang="en">First time on Fire TV</span><span lang="es">Primera vez en Fire TV</span></h2>
+  <div class="prose" data-rise><div lang="en"><ol class="steps"><li><span>Search for <strong>Downloader</strong> on the Fire TV home screen and install it.</span></li><li><span>Go to <strong>Settings › My Fire TV › About</strong> and press <strong>Fire TV Stick</strong> seven times to unlock Developer options.</span></li><li><span>In <strong>Settings › My Fire TV › Developer options › Install unknown apps</strong>, turn on Downloader.</span></li><li><span>Open Downloader, type <strong>6378067</strong> and install.</span></li></ol></div><div lang="es"><ol class="steps"><li><span>Busca <strong>Downloader</strong> en la pantalla de inicio del Fire TV e instálala.</span></li><li><span>Ve a <strong>Configuración › Mi Fire TV › Acerca de</strong> y pulsa siete veces sobre <strong>Fire TV Stick</strong> para desbloquear las opciones de desarrollador.</span></li><li><span>En <strong>Configuración › Mi Fire TV › Opciones para desarrolladores › Instalar aplicaciones desconocidas</strong>, activa Downloader.</span></li><li><span>Abre Downloader, escribe <strong>6378067</strong> e instala.</span></li></ol></div></div>
+</section>
+<section class="part" id="adb" data-for="tv">
+  <h2 class="h2"><span lang="en">With a computer</span><span lang="es">Con un ordenador</span></h2>
+  <div class="prose" data-rise><div lang="en"><p>With ADB, from a computer on the same network as the TV:</p><pre><code>adb connect &lt;tv-ip-address&gt;
 adb install Notflix-armeabi-v7a.apk</code></pre></div><div lang="es"><p>Con ADB, desde un ordenador en la misma red que la tele:</p><pre><code>adb connect &lt;ip-de-la-tele&gt;
-adb install Notflix-armeabi-v7a.apk</code></pre></div></section><section id="phone" data-rise><h2><span lang="en">Android phones</span><span lang="es">Móviles Android</span></h2><div lang="en"><p>Open this page on your phone and tap the file. Allow your browser to install apps when the phone asks.</p><div class="big-links">
+adb install Notflix-armeabi-v7a.apk</code></pre></div></div>
+</section>
+<section class="part" id="phone" data-for="phone">
+  <h2 class="h2"><span lang="en">Android phones</span><span lang="es">Móviles Android</span></h2>
+  <div class="prose" data-rise><div lang="en"><p>Open this page on your phone and tap the file. Allow your browser to install apps when the phone asks.</p><div class="rows">
       <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-Mobile-arm64.apk"><div><b>Most phones</b><span>Notflix-Mobile-arm64.apk</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a>
       <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-Mobile-arm32.apk"><div><b>Older phones</b><span>Notflix-Mobile-arm32.apk</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a>
-      <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-Mobile-amd64.apk"><div><b>Chromebooks and emulators</b><span>Notflix-Mobile-amd64.apk (x86_64) · <span>i686 on the releases page</span></span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a></div></div><div lang="es"><p>Abre esta página en el móvil y toca el archivo. Deja que el navegador instale apps cuando el móvil lo pregunte.</p><div class="big-links">
+      <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-Mobile-amd64.apk"><div><b>Chromebooks and emulators</b><span>Notflix-Mobile-amd64.apk (x86_64) · <span>i686 on the releases page</span></span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a></div></div><div lang="es"><p>Abre esta página en el móvil y toca el archivo. Deja que el navegador instale apps cuando el móvil lo pregunte.</p><div class="rows">
       <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-Mobile-arm64.apk"><div><b>Casi todos los móviles</b><span>Notflix-Mobile-arm64.apk</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a>
       <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-Mobile-arm32.apk"><div><b>Móviles antiguos</b><span>Notflix-Mobile-arm32.apk</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a>
-      <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-Mobile-amd64.apk"><div><b>Chromebooks y emuladores</b><span>Notflix-Mobile-amd64.apk (x86_64) · <span>i686 en la página de versiones</span></span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a></div></div></section><section id="iphone" data-rise><h2><span lang="en">iPhone and iPad</span><span lang="es">iPhone y iPad</span></h2><div lang="en"><p>Download <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix.ipa">Notflix.ipa</a> and install it with SideStore or AltStore and a free Apple ID. No jailbreak needed.</p><p>With a free Apple ID, Apple makes you renew the app every 7 days. SideStore and AltStore can do it for you.</p></div><div lang="es"><p>Descarga <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix.ipa">Notflix.ipa</a> e instálala con SideStore o AltStore y un Apple ID gratuito. No hace falta jailbreak.</p><p>Con un Apple ID gratuito, Apple obliga a renovar la app cada 7 días. SideStore y AltStore pueden hacerlo por ti.</p></div></section><section id="updates" data-rise><h2><span lang="en">Updates</span><span lang="es">Actualizaciones</span></h2><div lang="en"><p>Once installed, Notflix checks this project's releases and offers each update inside the app. Your profiles, settings and progress stay.</p><p>Every version, with its full notes, is on the <a href="https://github.com/DaoeZ/notflix/releases">releases page</a>.</p></div><div lang="es"><p>Una vez instalada, Notflix mira las versiones de este proyecto y te ofrece cada actualización dentro de la app. Tus perfiles, ajustes y progreso se quedan.</p><p>Todas las versiones, con sus notas completas, están en la <a href="https://github.com/DaoeZ/notflix/releases">página de versiones</a>.</p></div></section><section id="verify" data-rise><h2><span lang="en">Check the files</span><span lang="es">Comprobar archivos</span></h2><div lang="en"><p>Download only from this page or the GitHub releases. Each release lists the SHA-256 of every file in <a href="https://github.com/DaoeZ/notflix/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a>. Official builds are signed with the same key, so an update from anywhere else will refuse to install over them.</p></div><div lang="es"><p>Descarga solo desde esta página o desde las versiones de GitHub. Cada versión lista el SHA-256 de cada archivo en <a href="https://github.com/DaoeZ/notflix/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a>. Las versiones oficiales van firmadas con la misma clave, así que una copia de otro sitio no se instalará encima.</p></div></section></div>
+      <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-Mobile-amd64.apk"><div><b>Chromebooks y emuladores</b><span>Notflix-Mobile-amd64.apk (x86_64) · <span>i686 en la página de versiones</span></span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a></div></div></div>
+</section>
+<section class="part" id="iphone" data-for="iphone">
+  <h2 class="h2"><span lang="en">iPhone and iPad</span><span lang="es">iPhone y iPad</span></h2>
+  <div class="prose" data-rise><div lang="en"><p>Download <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix.ipa">Notflix.ipa</a> and install it with SideStore or AltStore and a free Apple ID. No jailbreak needed.</p><p>With a free Apple ID, Apple makes you renew the app every 7 days. SideStore and AltStore can do it for you.</p></div><div lang="es"><p>Descarga <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix.ipa">Notflix.ipa</a> e instálala con SideStore o AltStore y un Apple ID gratuito. No hace falta jailbreak.</p><p>Con un Apple ID gratuito, Apple obliga a renovar la app cada 7 días. SideStore y AltStore pueden hacerlo por ti.</p></div></div>
+</section>
+<section class="part" id="updates">
+  <h2 class="h2"><span lang="en">Updates</span><span lang="es">Actualizaciones</span></h2>
+  <div class="prose" data-rise><div lang="en"><p>Once installed, Notflix checks this project's releases and offers each update inside the app. Your profiles, settings and progress stay.</p><p>Every version, with its full notes, is on the <a href="https://github.com/DaoeZ/notflix/releases">releases page</a>.</p></div><div lang="es"><p>Una vez instalada, Notflix mira las versiones de este proyecto y te ofrece cada actualización dentro de la app. Tus perfiles, ajustes y progreso se quedan.</p><p>Todas las versiones, con sus notas completas, están en la <a href="https://github.com/DaoeZ/notflix/releases">página de versiones</a>.</p></div></div>
+</section>
+<section class="part" id="verify">
+  <h2 class="h2"><span lang="en">Check the files</span><span lang="es">Comprobar archivos</span></h2>
+  <div class="prose" data-rise><div lang="en"><p>Download only from this page or the GitHub releases. Each release lists the SHA-256 of every file in <a href="https://github.com/DaoeZ/notflix/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a>. Official builds are signed with the same key, so an update from anywhere else will refuse to install over them.</p></div><div lang="es"><p>Descarga solo desde esta página o desde las versiones de GitHub. Cada versión lista el SHA-256 de cada archivo en <a href="https://github.com/DaoeZ/notflix/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a>. Las versiones oficiales van firmadas con la misma clave, así que una copia de otro sitio no se instalará encima.</p></div></div>
+</section>
 </div>
-<a class="word-cta page-end" href="../addons/">
-  <span class="say"><span lang="en">Installed? Add a source add-on next, or Play only finds trailers.</span><span lang="es">¿Ya la tienes? Ahora añade un complemento de fuentes, o Play solo encontrará tráilers.</span></span>
-  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20"/></svg>
-  <span class="word"><span lang="en">Add-ons</span><span lang="es">Añadir</span></span>
-</a>
+
+<section class="last page-last" data-strips="letter">
+  <div class="slot"></div>
+  <div><p class="last-say"><span lang="en">Installed? Add a source add-on next, or Play only finds trailers.</span><span lang="es">¿Ya la tienes? Ahora añade un complemento de fuentes, o Play solo encontrará tráilers.</span></p>
+  <a class="last-word" href="../addons/"><span lang="en">Add-ons</span><span lang="es">Añadir</span></a></div>
+</section>
+
 </main>
 <footer class="footer">
   <div class="footer-cols">
@@ -77,5 +111,22 @@ adb install Notflix-armeabi-v7a.apk</code></pre></div></section><section id="pho
   </div>
 </footer>
 <script src="../assets/site.js" defer></script>
+<script src="../assets/strips.js" defer></script>
+<script>
+// Only the steps for one device are on show: the one in the address, or else the one you are reading this on.
+(() => {
+  const picks = [...document.querySelectorAll("[data-pick]")], ua = navigator.userAgent;
+  const show = jump => {
+    const target = document.getElementById(location.hash.slice(1));
+    const mine = /iPhone|iPad/.test(ua) ? "iphone" : /Android.*Mobile/.test(ua) ? "phone" : "tv";
+    const now = target?.closest("[data-for]")?.dataset.for || document.documentElement.dataset.pick || mine;
+    document.documentElement.dataset.pick = now;
+    picks.forEach(a => { const on = a.dataset.pick === now; a.classList.toggle("btn-red", on); a.classList.toggle("btn-dark", !on); on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); });
+    if (jump && target) target.scrollIntoView();
+  };
+  addEventListener("hashchange", () => show(true));
+  show(true);
+})();
+</script>
 </body>
 </html>
