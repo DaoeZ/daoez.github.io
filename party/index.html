@@ -107,8 +107,6 @@
   $("code").textContent = `${code.slice(0, 3)} ${code.slice(3)}`;
   $("copy").dataset.copy = code;
   $("open").href = `notflix://party/${code}`;
-  // The iPhone build is a private beta: no public download button there.
-  if (/iPhone|iPad|iPod/.test(navigator.userAgent)) $("get").hidden = true;
 })();
 </script>
 </body>
