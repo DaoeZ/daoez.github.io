@@ -20,10 +20,14 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 .github/iphone_source.py
       - run: |
-          git diff --quiet -- apps.json && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "iPhone source: new version" -- apps.json
-          git push
+          if git diff --quiet -- apps.json; then
+            # Run by hand, it publishes anyway: that is how this last step gets tested.
+            [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || exit 0
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "iPhone source: new version" -- apps.json
+            git push
+          fi
           # A push made by a workflow does not publish the site by itself.
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
