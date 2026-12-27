@@ -25,6 +25,13 @@
 .phone { position: absolute; right: calc(var(--side) + 3vw); bottom: calc(var(--gap) * .35); width: clamp(110px, 13vw, 220px); aspect-ratio: 540 / 1142; }
 .phone img { width: 100%; height: 100%; object-fit: cover; }
 
+/* The browser: one wide screen, the words underneath. */
+.browser { padding: var(--gap) var(--side); }
+.browser .screen { aspect-ratio: 16 / 9; margin: clamp(40px, 5vw, 72px) 0 clamp(44px, 5vw, 76px); background: #000; }
+.browser .screen img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.browser-say { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 110px); }
+.browser-say p { font-size: 20px; max-width: 40ch; margin: 12px 0 24px; }
+
 /* The billboard outside: a real light box with black letters, filled in from GitHub. */
 .news { padding: var(--gap) var(--side); }
 .lightbox { background: var(--ink); color: #000; padding: clamp(20px, 3vw, 48px) clamp(18px, 3vw, 48px) clamp(12px, 2vw, 32px); }
@@ -62,7 +69,7 @@
   .film-say p { font-size: 18px; }
   .real { grid-template-columns: 1fr; padding-bottom: calc(var(--gap) + 120px); }
   .phone { right: calc(var(--side) + 14px); bottom: 40px; width: 30vw; }
-  .news-cols { grid-template-columns: 1fr; }
+  .news-cols, .browser-say { grid-template-columns: 1fr; }
   .party { grid-template-columns: 1fr; }
   .party-say { display: contents; }
   .house { order: 1; }

@@ -6,13 +6,13 @@
 <title>Notflix: a cinema for your Android TV and phone</title>
 <meta name="title-en" content="Notflix: a cinema for your Android TV and phone">
 <meta name="title-es" content="Notflix: un cine para tu Android TV y tu móvil">
-<meta name="description" content="Free, open-source app with a cinema look for Android TV, Fire TV and Android phones. It plays the Stremio add-ons you choose.">
+<meta name="description" content="Free, open-source app with a cinema look for Android TV, Fire TV, phones and the browser. It plays the Stremio add-ons you choose.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="canonical" href="https://daoez.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Notflix">
 <meta property="og:title" content="Notflix: a cinema for your Android TV and phone">
-<meta property="og:description" content="Free, open-source app with a cinema look for Android TV, Fire TV and Android phones. It plays the Stremio add-ons you choose.">
+<meta property="og:description" content="Free, open-source app with a cinema look for Android TV, Fire TV, phones and the browser. It plays the Stremio add-ons you choose.">
 <meta property="og:image" content="https://daoez.github.io/assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/icon-192.png" sizes="192x192">
@@ -37,7 +37,7 @@
   <div class="slot"></div>
   <div class="open-say">
     <h1 class="display"><span class="line"><span><span lang="en">Now showing</span><span lang="es">En cartelera</span></span></span> <span class="line"><span><span lang="en">on your TV</span><span lang="es">en tu tele</span></span></span></h1>
-    <p lang="en">A free app that turns Android TV, Fire TV and your phone into a cinema. It plays the Stremio add-ons you choose.</p><p lang="es">Una app gratuita que convierte tu Android TV, tu Fire TV y tu móvil en un cine. Reproduce los complementos de Stremio que tú eliges.</p>
+    <p lang="en">A free app that turns your TV, your phone and your computer into a cinema. It plays the Stremio add-ons you choose.</p><p lang="es">Una app gratuita que convierte tu tele, tu móvil y tu ordenador en un cine. Reproduce los complementos de Stremio que tú eliges.</p>
     <a class="btn btn-red" href="#install"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg><span lang="en">Install it</span><span lang="es">Instalarla</span></a>
   </div>
 </section>
@@ -57,6 +57,19 @@
   <div class="phone" data-ui><img src="assets/img/phone/home.jpg" width="540" height="1142" alt="Notflix on a phone" loading="lazy"></div>
 </section>
 
+<section class="browser" id="browser" data-strips="screen" aria-labelledby="browser-h">
+  <div data-rise><h2 class="h2" id="browser-h"><span lang="en">And on your computer</span><span lang="es">Y en el ordenador</span></h2></div>
+  <div class="screen" data-ui><img lang="en" src="assets/img/web-en.jpg" width="1600" height="900" alt="Notflix Web in a browser" loading="lazy"><img lang="es" src="assets/img/web-es.jpg" width="1600" height="900" alt="Notflix Web en un navegador" loading="lazy"></div>
+  <div class="browser-say" data-rise>
+    <div><h3 class="h3">Notflix Web</h3>
+    <p lang="en">The same Notflix, in a browser tab. Sign in with your Nuvio account and your profiles, list and progress are there. For movie night, Notflix Match puts a QR code on the screen and your friends vote from their phones, without an account. It's a test version.</p><p lang="es">El mismo Notflix, en una pestaña del navegador. Entras con tu cuenta de Nuvio y ahí están tus perfiles, tu lista y tu progreso. Si no os ponéis de acuerdo, Notflix Match enseña un QR y tus amigos votan desde su móvil, sin cuenta. Está en pruebas.</p>
+    <a class="btn btn-red" data-link="web" hidden><span lang="en">Open Notflix Web</span><span lang="es">Abrir Notflix Web</span></a></div>
+    <div><h3 class="h3">Notflix Server</h3>
+    <p lang="en">A free program for your computer that plays what a browser can't: torrents, MKV files and surround sound.<span data-server-soon> It isn't out yet.</span></p><p lang="es">Un programa gratuito para tu ordenador, que reproduce lo que un navegador no puede: torrents, archivos MKV y sonido envolvente.<span data-server-soon> Todavía no ha salido.</span></p>
+    <a class="btn btn-dark" href="download/#server"><span lang="en">How it works</span><span lang="es">Cómo funciona</span></a></div>
+  </div>
+</section>
+
 <section class="install" id="install" data-strips="code" aria-labelledby="install-h">
   <div class="install-head" data-rise>
     <h2 class="h2" id="install-h"><span lang="en">One code installs it</span><span lang="es">Un código y listo</span></h2>
@@ -70,6 +83,7 @@
     <a class="btn btn-dark" id="code-apk" href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-armeabi-v7a.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg><span lang="en">Download the APK</span><span lang="es">Descargar el APK</span></a>
     <a class="btn btn-dark" href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix-Mobile-arm64.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg><span lang="en">Android phone</span><span lang="es">Móvil Android</span></a>
     <a class="btn btn-dark" href="download/#iphone">iPhone</a>
+    <a class="btn btn-dark" href="download/#web"><span lang="en">Browser</span><span lang="es">Navegador</span></a>
   </div>
 </section>
 
@@ -120,14 +134,13 @@
     <a data-link="discord" hidden><b>Discord</b><span><span lang="en">Ask, get help and hear about each version first.</span><span lang="es">Pregunta, pide ayuda y entérate antes de cada versión.</span></span></a>
     <a href="https://www.reddit.com/r/NotflixTV/"><b>Reddit</b><span><span lang="en">Questions, ideas and news in r/NotflixTV.</span><span lang="es">Dudas, ideas y novedades en r/NotflixTV.</span></span></a>
     <a href="https://github.com/DaoeZ/notflix"><b>GitHub</b><span><span lang="en">All the code, every version and a place for bugs.</span><span lang="es">Todo el código, todas las versiones y un sitio para los fallos.</span></span></a>
-    <a data-link="web" hidden><b><span lang="en">Browser</span><span lang="es">Navegador</span></b><span><span lang="en">Notflix Web: open it here, with nothing to install.</span><span lang="es">Notflix Web: ábrela aquí, sin instalar nada.</span></span></a>
     <a data-link="donate" hidden><b><span lang="en">Popcorn</span><span lang="es">Palomitas</span></b><span><span lang="en">Notflix is free and stays free. If you enjoy it, you can treat me.</span><span lang="es">Notflix es gratis y lo seguirá siendo. Si te gusta, puedes invitarme.</span></span></a>
   </div>
 </section>
 
 <section class="ask" data-strips="curtain" aria-labelledby="ask-h">
   <div class="ask-head"><h2 class="h2" id="ask-h"><span lang="en">Before the lights go down</span><span lang="es">Antes de que se apague la luz</span></h2><a href="faq/"><span lang="en">All questions</span><span lang="es">Todas las preguntas</span></a></div>
-  <div class="ask-list" data-rise><details name="faq" open><summary><span lang="en">Why does Play only show trailers?</span><span lang="es">¿Por qué Play solo encuentra tráilers?</span></summary><div><p lang="en">Notflix has no content of its own. Install a source add-on and Play finds streams. The <a href="addons/">add-ons guide</a> takes five minutes.</p><p lang="es">Notflix no trae contenido. Instala un complemento de fuentes y Play encontrará enlaces. La <a href="addons/">guía de complementos</a> lleva cinco minutos.</p></div></details><details name="faq"><summary><span lang="en">Is it made by Netflix?</span><span lang="es">¿Es de Netflix?</span></summary><div><p lang="en">No. It is an independent fan project built on Nuvio, and it has nothing to do with Netflix. Never type your Netflix password in Notflix.</p><p lang="es">No. Es un proyecto independiente hecho por fans sobre Nuvio y no tiene nada que ver con Netflix. No escribas nunca tu contraseña de Netflix en Notflix.</p></div></details><details name="faq"><summary><span lang="en">Do I need an account?</span><span lang="es">¿Hace falta una cuenta?</span></summary><div><p lang="en">No. A free Nuvio account is optional: it keeps your profiles, list and progress in step between TV and phone.</p><p lang="es">No. La cuenta gratuita de Nuvio es opcional: sirve para llevar tus perfiles, tu lista y tu progreso de la tele al móvil.</p></div></details><details name="faq"><summary><span lang="en">Is there an iPhone version?</span><span lang="es">¿Hay versión para iPhone?</span></summary><div><p lang="en">Yes. Download <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix.ipa">Notflix.ipa</a> and install it with SideStore or AltStore and a free Apple ID. Apple makes you renew it every 7 days.</p><p lang="es">Sí. Descarga <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix.ipa">Notflix.ipa</a> e instálala con SideStore o AltStore y un Apple ID gratuito. Apple obliga a renovarla cada 7 días.</p></div></details><details name="faq"><summary><span lang="en">Does it work on Samsung or LG TVs?</span><span lang="es">¿Funciona en teles Samsung o LG?</span></summary><div><p lang="en">Not yet: they run Tizen and webOS, not Android. Plug in an Android TV stick or a Fire TV and it works.</p><p lang="es">Todavía no: usan Tizen y webOS, no Android. Con un stick Android TV o un Fire TV funciona.</p></div></details></div>
+  <div class="ask-list" data-rise><details name="faq" open><summary><span lang="en">Why does Play only show trailers?</span><span lang="es">¿Por qué Play solo encuentra tráilers?</span></summary><div><p lang="en">Notflix has no content of its own. Install a source add-on and Play finds streams. The <a href="addons/">add-ons guide</a> takes five minutes.</p><p lang="es">Notflix no trae contenido. Instala un complemento de fuentes y Play encontrará enlaces. La <a href="addons/">guía de complementos</a> lleva cinco minutos.</p></div></details><details name="faq"><summary><span lang="en">Is it made by Netflix?</span><span lang="es">¿Es de Netflix?</span></summary><div><p lang="en">No. It is an independent fan project built on Nuvio, and it has nothing to do with Netflix. Never type your Netflix password in Notflix.</p><p lang="es">No. Es un proyecto independiente hecho por fans sobre Nuvio y no tiene nada que ver con Netflix. No escribas nunca tu contraseña de Netflix en Notflix.</p></div></details><details name="faq"><summary><span lang="en">Do I need an account?</span><span lang="es">¿Hace falta una cuenta?</span></summary><div><p lang="en">No. A free Nuvio account is optional: it keeps your profiles, list and progress in step between TV and phone.</p><p lang="es">No. La cuenta gratuita de Nuvio es opcional: sirve para llevar tus perfiles, tu lista y tu progreso de la tele al móvil.</p></div></details><details name="faq"><summary><span lang="en">Is there an iPhone version?</span><span lang="es">¿Hay versión para iPhone?</span></summary><div><p lang="en">Yes. Download <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix.ipa">Notflix.ipa</a> and install it from a computer with iloader and a free Apple Account. The <a href="download/#iphone">download page</a> has the steps. Apple makes you renew it every 7 days.</p><p lang="es">Sí. Descarga <a href="https://github.com/DaoeZ/notflix/releases/latest/download/Notflix.ipa">Notflix.ipa</a> e instálala desde un ordenador con iloader y una cuenta de Apple gratuita. Los pasos están en la <a href="download/#iphone">página de descarga</a>. Apple obliga a renovarla cada 7 días.</p></div></details><details name="faq"><summary><span lang="en">Is there an Apple TV version?</span><span lang="es">¿Hay versión para Apple TV?</span></summary><div><p lang="en">A beta is on the way. There is no file to download yet. The <a href="download/#appletv">download page</a> says how it is going.</p><p lang="es">Hay una beta en camino. Todavía no hay archivo para descargar. En la <a href="download/#appletv">página de descarga</a> se cuenta cómo va.</p></div></details><details name="faq"><summary><span lang="en">Does it work on Samsung or LG TVs?</span><span lang="es">¿Funciona en teles Samsung o LG?</span></summary><div><p lang="en">Not yet: they run Tizen and webOS, not Android. Plug in an Android TV stick or a Fire TV and it works.</p><p lang="es">Todavía no: usan Tizen y webOS, no Android. Con un stick Android TV o un Fire TV funciona.</p></div></details></div>
 </section>
 
 <section class="last" data-strips="letter">

@@ -19,6 +19,7 @@
 
   Object.assign(S.shapes, {
     frames: el => { frame($(".tv", el).getBoundingClientRect(), 28, 14, 0, S.W < 700 ? 4 : 7, 5); frame($(".phone", el).getBoundingClientRect(), 6, 12, 84, S.W < 700 ? 4 : 6, 4); },
+    screen: el => frame($(".screen", el).getBoundingClientRect(), 44, 16, 0, S.W < 700 ? 4 : 7, 5),
     lightbox: el => frame($(".lightbox", el).getBoundingClientRect(), 44, 16, 0, S.W < 700 ? 6 : 12, S.W < 700 ? 3 : 6),
     house: el => house($(".house", el).getBoundingClientRect()),
     bill: () => curtain(calm ? 1 : billOpen()),

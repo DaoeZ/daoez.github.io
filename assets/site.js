@@ -18,13 +18,21 @@
   setLang(root.dataset.lang || "en");
 
   // Community addresses. Empty means the link stays hidden everywhere on the site.
-  const LINKS = { discord: "", donate: "", web: "" };
+  const LINKS = { discord: "", donate: "", web: "https://daoez-stream.vercel.app/" };
   $$("[data-link]").forEach(a => {
     const url = LINKS[a.dataset.link];
     if (!url) return;
     a.href = url; a.hidden = false;
     if (a.parentElement.matches("li")) a.parentElement.hidden = false;
   });
+
+  // Notflix Server downloads: the folder that holds the files, ending in "/". Empty means the page says it isn't out yet.
+  const SERVER = "https://github.com/DaoeZ/notflix-server/releases/latest/download/";
+  if (SERVER) {
+    $$("[data-server]").forEach(a => a.href = SERVER + a.dataset.server);
+    $$("[data-server-out]").forEach(e => e.hidden = false);
+    $$("[data-server-soon]").forEach(e => e.hidden = true);
+  }
 
   // Copy buttons: data-copy holds the text.
   $$("[data-copy]").forEach(btn => btn.addEventListener("click", async () => {
