@@ -128,7 +128,7 @@
     $$(`[data-release=${box}]`).forEach(e => e.hidden = false);
   };
   fetch("https://api.github.com/repos/DaoeZ/notflix/releases?per_page=12").then(r => r.ok ? r.json() : []).then(list => {
-    const stable = list.find(r => !r.prerelease && !r.draft), beta = list.find(r => r.prerelease && !r.draft);
+    const stable = list.find(r => !r.prerelease && !r.draft), beta = list.find(r => r.prerelease && !r.draft && /^v?\d/.test(r.tag_name)); // not the Apple TV betas (tvos-…)
     if (stable) post("stable", stable);
     if (beta && (!stable || beta.published_at > stable.published_at)) post("beta", beta);
     wake();
