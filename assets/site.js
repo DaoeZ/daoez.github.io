@@ -18,7 +18,7 @@
   setLang(root.dataset.lang || "en");
 
   // Community addresses. Empty means the link stays hidden everywhere on the site.
-  const LINKS = { discord: "", donate: "", web: "https://daoez-stream.vercel.app/" };
+  const LINKS = { discord: "https://discord.gg/dewjycRdGS", donate: "", web: "https://daoez-stream.vercel.app/" };
   $$("[data-link]").forEach(a => {
     const url = LINKS[a.dataset.link];
     if (!url) return;
